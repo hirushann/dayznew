@@ -2,7 +2,7 @@ import { cacheLife } from "next/cache";
 import Link from "next/link";
 import { ExternalLink } from "@/components/ui/external-link";
 import { nav, site } from "@/content/site";
-import { BackToTop } from "./footer-client";
+import { BackToTop, RegionalAddress } from "./footer-client";
 
 async function Year() {
   "use cache";
@@ -34,12 +34,7 @@ export function Footer() {
             {site.email}
           </a>
           <div className="mt-6">
-            <p className="micro-label">Sri Lanka branch</p>
-            <address className="text-fg-muted mt-2 not-italic">
-              {site.address.street}, {site.address.locality}
-              <br />
-              {site.address.region} {site.address.postalCode}, Sri Lanka
-            </address>
+            <RegionalAddress />
           </div>
         </div>
 
