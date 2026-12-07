@@ -160,51 +160,54 @@ export const refund: LegalDoc = {
   slug: "refund-policy",
   title: "Refund Policy",
   updated,
-  intro: `Thank you for choosing ${site.name}. We want you to be satisfied with our services and products. If you are not, this policy explains when and how you can cancel and get a refund.`,
+  intro: `Thank you for choosing ${site.name}. We want you to be fully satisfied with our services and products. If you are not, we are here to help. This policy explains when you can cancel, get a refund or change what you ordered.`,
   sections: [
     {
-      heading: "Custom development and design services",
+      heading: "Cancellations",
       body: [
-        "You can cancel a project before work starts and receive a full refund of any amount paid.",
+        "You can cancel a custom development or design project before work starts and receive a full refund of any amount paid.",
         "If you cancel after work has started, we refund the amount paid less the value of work already completed, based on the milestones in your proposal.",
-        "Payments for milestones you have reviewed and approved are non-refundable.",
+        "You can cancel a software product or subscription such as eZearch within 14 days of your first payment for a full refund. You can cancel a subscription at any time to stop future renewals.",
       ],
     },
     {
-      heading: "Software products and subscriptions",
+      heading: "Refunds",
       body: [
-        "You can request a full refund within 14 days of your first payment for a software product or subscription such as eZearch.",
-        "Renewal payments can be refunded if you request it within 14 days of the renewal date and have not used the product during that period. You can cancel a subscription at any time to stop future renewals.",
+        "Once we receive your cancellation or refund request, we will review it and let you know within 5 business days whether it is approved.",
+        "If approved, the refund is made to your original payment method. Renewal payments can be refunded if you ask within 14 days of the renewal date and have not used the product during that period.",
+      ],
+    },
+    {
+      heading: "Changes to your order",
+      body: [
+        "If you want to change the scope of a project or switch to a different plan, contact us within 14 days of your order. We will adjust the work or plan and credit or charge the difference.",
       ],
     },
     {
       heading: "Non-refundable items",
       body: [
         "Third-party costs paid on your behalf, such as domain names, hosting, licences and app store fees.",
-        "Work completed and approved by you.",
+        "Milestones and work you have reviewed and approved.",
+        "Subscription periods that have already been used, other than as set out above.",
       ],
     },
     {
       heading: "Faulty or incorrect deliverables",
       body: [
-        "If something we deliver does not match the agreed scope or does not work as agreed, tell us as soon as possible. We will fix it at no extra cost or, if we cannot, refund the amount paid for that part.",
-      ],
-    },
-    {
-      heading: "How to request a refund",
-      body: [
-        `Email ${site.email} with your name, invoice or order number and the reason for your request. We will review it and let you know whether it is approved within 5 business days.`,
+        "If something we deliver does not match the agreed scope or does not work as agreed, contact us immediately. We will fix it at no extra cost or, if we cannot, refund the amount paid for that part, whichever you prefer.",
       ],
     },
     {
       heading: "Processing time",
       body: [
-        "Approved refunds are processed within 7–14 business days to the original payment method. Depending on your bank or card issuer, it may take a few more days for the refund to appear in your account.",
+        "Approved refunds are processed within 7–14 business days. Depending on your bank or card issuer, it may take a few more days for the refund to appear in your account.",
       ],
     },
     {
       heading: "Contact us",
-      body: [`If you have any question about this policy, contact us at ${contact}.`],
+      body: [
+        `To request a refund or ask about this policy, contact us at ${contact}. Please include your name, invoice or order number and the reason for your request.`,
+      ],
     },
   ],
 };

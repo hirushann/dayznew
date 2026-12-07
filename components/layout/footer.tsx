@@ -33,6 +33,14 @@ export function Footer() {
           >
             {site.email}
           </a>
+          <div className="mt-6">
+            <p className="micro-label">Sri Lanka branch</p>
+            <address className="text-fg-muted mt-2 not-italic">
+              {site.address.street}, {site.address.locality}
+              <br />
+              {site.address.region} {site.address.postalCode}, Sri Lanka
+            </address>
+          </div>
         </div>
 
         <nav aria-label="Footer" className="md:col-span-2 md:col-start-7">
